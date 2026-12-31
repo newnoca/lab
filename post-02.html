@@ -1,0 +1,111 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>일레븐랩스 AI 내레이션 고르는 법, 같은 원고로 만든 음성 세 개 비교하기 | 뉴노카연구소</title><meta name="description" content="같은 원고로 AI 내레이션을 세 번 만들었다면 각 파일을 받아써서 원고와 다른 낱말에 밑줄을 긋습니다. 밑줄이 가장 적은 파일부터 그 대목을 직접 듣고, 발음이 또렷하면 영상에 맞춰 말이 어디서 끊기는지 확인합니다."><link rel="canonical" href="https://newnoca.tistory.com/2"><meta property="og:title" content="일레븐랩스 AI 내레이션 고르는 법, 같은 원고로 만든 음성 세 개 비교하기 | 뉴노카연구소"><meta property="og:description" content="같은 원고로 AI 내레이션을 세 번 만들었다면 각 파일을 받아써서 원고와 다른 낱말에 밑줄을 긋습니다. 밑줄이 가장 적은 파일부터 그 대목을 직접 듣고, 발음이 또렷하면 영상에 맞춰 말이 어디서 끊기는지 확인합니다."><meta property="og:image" content="https://newnoca.github.io/lab/img/P06a_1400.jpg"><meta property="og:locale" content="ko_KR">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;700&amp;display=swap"><style>/* 쇼케이스 v4(사용자가 고른 철학판) 토큰을 그대로 쓴다 */
+:root{--bg:#ecebe7;--fg:#0c0c0d;--sub:#4a4b4f;--face:#e2e1dc;--line:#cdccc6;--focus:#2a6bff;color-scheme:light;background:var(--bg);color:var(--fg);font:16px/1.65 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0 auto;width:min(94vw,1480px)}h1,h2,h3,p,figure,ul{margin:0}a{color:inherit}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+h1,h2{line-height:1.28;font-weight:700;letter-spacing:-.015em;text-wrap:balance}h1{font-size:clamp(30px,3.5vw,54px)}h2{font-size:clamp(24px,2.2vw,32px)}
+.k,.note{color:var(--sub);font-size:15px}
+.top{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{display:flex;align-items:center;min-height:44px}.logo svg{height:38px;display:block}
+.top nav{display:flex;gap:4px}.top nav a,.go a,footer a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.top nav a{padding:0 12px;min-width:44px;justify-content:center}.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px;padding:8px 0 72px}.say{grid-column:span 4;display:flex;flex-direction:column;gap:18px;padding-right:12px}.say p{color:var(--sub);max-width:30em}.lead{grid-column:span 8}
+.say .go{color:var(--fg);display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:auto;padding-bottom:58px}.go a{font-weight:700;border-bottom:2px solid var(--fg)}
+.lead,.card{display:block;text-decoration:none}.art{display:block;background:var(--face);overflow:hidden}.art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}.lead .art img{height:auto}
+.lead b,.card b{display:block;margin-top:10px;line-height:1.45;font-size:17px}.lead:hover b,.card:hover b,.list a:hover b{text-decoration:underline;text-underline-offset:4px}
+.note{margin-top:4px}.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:36px 20px;margin-top:20px}.card .art{height:clamp(240px,31vw,460px)}.s4{grid-column:span 4}.s5{grid-column:span 5}.s7{grid-column:span 7}.s4 .art{height:clamp(220px,25vw,380px)}
+#posts{padding-top:88px}.list{list-style:none;padding:0;margin-top:20px;border-top:1px solid var(--fg)}.list a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none}.list b{font-size:clamp(17px,1.5vw,21px);line-height:1.45}
+footer{margin-top:96px;padding:28px 0 56px;border-top:1px solid var(--fg)}footer p{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:8px}footer a{text-decoration:underline;text-underline-offset:5px}
+article{max-width:860px;margin:auto;padding-top:24px}article>header{padding-bottom:28px}article h1{font-size:clamp(28px,3.4vw,44px)}article>header p{margin-top:12px}
+.body{font-size:17px;line-height:1.8}.body>*{margin:0 auto 22px;max-width:680px}.body h2{font-size:24px;margin-top:48px}.body h3{font-size:19px;margin-top:32px}.body figure{max-width:none;margin:34px 0}.body img{display:block;width:100%;height:auto;background:var(--face)}
+.body a{text-underline-offset:4px}.body li{margin-bottom:8px}.body pre{white-space:pre-wrap;background:var(--face);padding:16px;font:16px/1.7 inherit;font-family:inherit}.body blockquote{padding-left:18px;border-left:2px solid var(--line)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.6}th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}td:first-child,th:first-child{word-break:keep-all;overflow-wrap:normal;min-width:4.2em}.s5 .art img{object-position:50% 0}thead th{border-color:var(--fg)}
+.film{background:var(--face);margin-bottom:34px}.film video{display:block;margin:auto;max-width:100%;max-height:78vh}
+.next{display:grid;gap:4px;margin-top:64px;padding-top:18px;border-top:1px solid var(--fg)}.next span{color:var(--sub);font-size:15px}.next a{font-weight:700;font-size:20px;line-height:1.45;min-height:44px}
+@media(max-width:860px){.hero{gap:24px;padding-bottom:56px}.say,.lead{grid-column:1/-1}.say{padding:0}.say .go{margin:0;padding:0}.grid{gap:28px 14px}.s4,.s5,.s7{grid-column:span 6}.card .art,.s4 .art{height:46vw}.s7{grid-column:1/-1}.s7 .art{height:58vw}.s5{grid-column:1/-1}.s5 .art{height:70vw}.top{height:64px}.logo svg{height:32px}.top nav{gap:0}.top nav a{padding:0 9px}}
+@media(max-width:480px){.list a{grid-template-columns:minmax(0,1fr)}.card b{font-size:16px}th,td{padding-right:10px;font-size:15px}}
+</style></head><body>
+<header class="top"><a class="logo" href="index.html" aria-label="뉴노카연구소 처음 화면"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 251 216" fill="#0C0C0D"><path transform="translate(0 0)" d="M0 0H15V100H0ZM57 0H72V100H57ZM0 0L18.75 0L72 100L53.25 100Z"/><path transform="translate(81 0)" d="M0 0H15V100H0ZM0 0H61V15H0ZM0 85H61V100H0Z"/><path transform="translate(151 0)" d="M0 0L17.25 0L39.25 100L22 100ZM41.38 0L58.62 0L39.25 100L22 100ZM41.38 0L58.62 0L78 100L60.75 100ZM82.75 0L100 0L78 100L60.75 100Z"/><path transform="translate(0 116)" d="M0 0H15V100H0ZM41 0H56V100H41ZM0 0L18.75 0L56 100L37.25 100Z"/><path transform="translate(65 116)" d="M22 0H34A22 22 0 0 1 56 22V78A22 22 0 0 1 34 100H22A22 22 0 0 1 0 78V22A22 22 0 0 1 22 0ZM22 15A7 7 0 0 0 15 22V78A7 7 0 0 0 22 85H34A7 7 0 0 0 41 78V22A7 7 0 0 0 34 15Z"/><path transform="translate(130 116)" d="M56 0H22A22 22 0 0 0 0 22V78A22 22 0 0 0 22 100H56V85H22A7 7 0 0 1 15 78V22A7 7 0 0 1 22 15H56Z"/><path transform="translate(195 116)" d="M0 100V22A22 22 0 0 1 22 0H34A22 22 0 0 1 56 22V100H41V67H15V100ZM22 15A7 7 0 0 0 15 22V52H41V22A7 7 0 0 0 34 15Z"/><g fill="#0C0C0D"><path transform="translate(81 0)" d="M0 42.5H52.46V57.5H0Z"/></g></svg>
+</a><nav aria-label="주 메뉴"><a href="index.html#works">작업</a><a href="index.html#posts">글</a><a href="index.html#channels">채널</a></nav></header>
+<main><article><header><h1>일레븐랩스 AI 내레이션 고르는 법, 같은 원고로 만든 음성 세 개 비교하기</h1><p class="k">12월 30일</p></header><div class="body"><p>같은 원고로 AI 내레이션을 세 번 만들었다면 각 파일을 받아써서 원고와 다른 낱말에 밑줄을 긋습니다. 밑줄이 가장 적은 파일부터 그 대목을 직접 듣고, 발음이 또렷하면 영상에 맞춰 말이 어디서 끊기는지 확인합니다.</p>
+<h2>원고와 목소리를 고정하고 음성 세 개 저장하기</h2>
+<p>예를 들어 꽃집에서 꽃다발 예약 방법을 안내하는 영상을 만든다고 해 봅니다. 손님은 언제까지 주문하고 언제 꽃을 찾으러 가야 할까요? 원고에서 주문 마감일과 수령일을 먼저 표시해 둡니다.</p>
+<p>날짜는 ‘팔월 이십팔일’처럼 읽을 소리대로 씁니다. 주문 안내와 수령 안내 사이에는 한 줄을 비웁니다. 이렇게 정리한 원고를 매번 통째로 넣고 목소리와 말하기 설정은 그대로 둡니다.</p>
+<p>일레븐랩스(ElevenLabs)에서 ‘시드(seed)’라는 칸이 보이면 이 값만 바꿔 세 번 만듭니다. 시드는 음성을 만들 때 쓰는 시작값입니다. 입력 칸이 없으면 같은 설정으로 세 번 만듭니다.</p>
+<p><a href="https://elevenlabs.io/docs/api-reference/text-to-speech/convert">일레븐랩스 음성 생성 문서</a>에 따르면 시드는 선택 사항이며, 같은 시드와 설정을 써도 똑같은 음성이 나온다는 보장은 없습니다. 파일은 만들 때마다 바로 저장합니다. 이름에 만든 순서를 적고 시드를 썼다면 그 값도 덧붙입니다.</p>
+<p>사용량이 궁금하다면 음성을 만들기 전과 세 파일을 모두 저장한 뒤에 남은 크레딧을 적어 둡니다. 처음 잔액에서 나중 잔액을 빼면 그사이에 쓴 크레딧이 나옵니다.</p>
+<h2>받아쓴 말이 원고와 다른 곳 세기</h2>
+<p>음성을 글로 옮기는 프로그램이 있다면 파일 전체를 한 번 받아씁니다. 다음에는 같은 파일을 문단별로 잘라 다시 받아씁니다. 프로그램이 없다면 원고를 옆에 두고 처음에는 끝까지, 다음에는 문단마다 멈춰 가며 듣습니다.</p>
+<p>원고와 다른 곳을 셀 때는 소리 내어 읽어 봅니다. ‘팔월’과 ‘8월’은 표기만 다르니 밑줄을 긋지 않습니다. 반대로 주문을 받는 날이 다른 날짜로 적혔다면 그 문장을 표시합니다.</p>
+<p>두 차례 모두 같은 자리에서 원고와 어긋났다면 한 곳으로 셉니다. 기록표에서는 ‘두 번 다’ 칸에만 적습니다. 합계가 같으면 이 칸에 적힌 낱말이 적은 파일부터 듣습니다.</p>
+<h2>날짜가 제대로 들리는지 확인하고 영상에 맞추기</h2>
+<p>받아쓰기 프로그램도 말을 잘못 알아들을 수 있습니다. 날짜에 밑줄이 있다면 원고를 잠시 덮고 그 문장을 들어 봅니다. 들리는 대로 주문일과 수령일을 적은 다음에 원고를 펼쳐 맞춰 봅니다.</p>
+<p>발음이 분명하면 받아쓰기 때문에 원고를 바꿀 필요는 없습니다. 날짜가 뭉개져 들리면 다른 파일의 같은 문장을 들어 봅니다. 세 파일 모두 같은 대목에서 막히면 그 부분만 읽기 쉽게 풀어 써서 다시 만듭니다.</p>
+<p>이제 영상에 음성을 얹습니다. 꽃을 찾는 날짜가 화면에 떴는데 목소리는 아직 주문 마감을 설명하고 있다면 다른 파일도 같은 장면에 넣어 봅니다. 발음이 또렷한 파일 중에서 안내가 바뀌는 순간에 맞춰 한 박자 쉬는 쪽을 고릅니다.</p>
+<h2>복사해서 쓰는 내레이션 비교 기록표</h2>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>확인할 내용</th>
+<th>음성 A</th>
+<th>음성 B</th>
+<th>음성 C</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>파일 이름과 시드</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>전체 길이</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>한 번만 다르게 들리거나 적힌 말</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>두 번 다 원고와 어긋난 말</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>차이가 난 곳의 합계</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>직접 들은 발음</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>쉼이 화면과 어긋나는 시각</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>마지막 낱말이 끝까지 들리는지</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>결정과 이유</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>마지막 칸을 채우기 전에 영상 끝을 한 번 더 재생합니다. 특히 ‘까지’와 ‘부터’에 귀를 기울입니다. 날짜가 또렷해도 뒤에 붙은 말이 잘리면 그날 주문이 끝나는지 시작하는지 알기 어렵습니다.</p></div><nav class="next" aria-label="이어 보기"><span>다음 글</span><a href="post-01.html">AI의 글·영상 평가가 매번 다를 때, 두 번 물어 고칠 곳 찾는 법</a></nav></article></main><footer id="channels"><h2>뉴노카연구소 채널</h2><p><a href="https://www.youtube.com/@newnocaai">유튜브</a><a href="https://blog.naver.com/s05698">네이버 블로그</a><a href="https://newnoca.tistory.com">티스토리</a></p></footer></body></html>

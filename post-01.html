@@ -1,0 +1,80 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI의 글·영상 평가가 매번 다를 때, 두 번 물어 고칠 곳 찾는 법 | 뉴노카연구소</title><meta name="description" content="AI의 평가가 매번 다르면 같은 자료로 두 번 묻습니다. 두 답에서 겹치는 지적만 골라 고칩니다."><link rel="canonical" href="https://newnoca.tistory.com/1"><meta property="og:title" content="AI의 글·영상 평가가 매번 다를 때, 두 번 물어 고칠 곳 찾는 법 | 뉴노카연구소"><meta property="og:description" content="AI의 평가가 매번 다르면 같은 자료로 두 번 묻습니다. 두 답에서 겹치는 지적만 골라 고칩니다."><meta property="og:image" content="https://newnoca.github.io/lab/img/P06a_1400.jpg"><meta property="og:locale" content="ko_KR">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;700&amp;display=swap"><style>/* 쇼케이스 v4(사용자가 고른 철학판) 토큰을 그대로 쓴다 */
+:root{--bg:#ecebe7;--fg:#0c0c0d;--sub:#4a4b4f;--face:#e2e1dc;--line:#cdccc6;--focus:#2a6bff;color-scheme:light;background:var(--bg);color:var(--fg);font:16px/1.65 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0 auto;width:min(94vw,1480px)}h1,h2,h3,p,figure,ul{margin:0}a{color:inherit}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+h1,h2{line-height:1.28;font-weight:700;letter-spacing:-.015em;text-wrap:balance}h1{font-size:clamp(30px,3.5vw,54px)}h2{font-size:clamp(24px,2.2vw,32px)}
+.k,.note{color:var(--sub);font-size:15px}
+.top{height:76px;display:flex;align-items:center;justify-content:space-between}.logo{display:flex;align-items:center;min-height:44px}.logo svg{height:38px;display:block}
+.top nav{display:flex;gap:4px}.top nav a,.go a,footer a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.top nav a{padding:0 12px;min-width:44px;justify-content:center}.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px;padding:8px 0 72px}.say{grid-column:span 4;display:flex;flex-direction:column;gap:18px;padding-right:12px}.say p{color:var(--sub);max-width:30em}.lead{grid-column:span 8}
+.say .go{color:var(--fg);display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:auto;padding-bottom:58px}.go a{font-weight:700;border-bottom:2px solid var(--fg)}
+.lead,.card{display:block;text-decoration:none}.art{display:block;background:var(--face);overflow:hidden}.art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}.lead .art img{height:auto}
+.lead b,.card b{display:block;margin-top:10px;line-height:1.45;font-size:17px}.lead:hover b,.card:hover b,.list a:hover b{text-decoration:underline;text-underline-offset:4px}
+.note{margin-top:4px}.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:36px 20px;margin-top:20px}.card .art{height:clamp(240px,31vw,460px)}.s4{grid-column:span 4}.s5{grid-column:span 5}.s7{grid-column:span 7}.s4 .art{height:clamp(220px,25vw,380px)}
+#posts{padding-top:88px}.list{list-style:none;padding:0;margin-top:20px;border-top:1px solid var(--fg)}.list a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none}.list b{font-size:clamp(17px,1.5vw,21px);line-height:1.45}
+footer{margin-top:96px;padding:28px 0 56px;border-top:1px solid var(--fg)}footer p{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:8px}footer a{text-decoration:underline;text-underline-offset:5px}
+article{max-width:860px;margin:auto;padding-top:24px}article>header{padding-bottom:28px}article h1{font-size:clamp(28px,3.4vw,44px)}article>header p{margin-top:12px}
+.body{font-size:17px;line-height:1.8}.body>*{margin:0 auto 22px;max-width:680px}.body h2{font-size:24px;margin-top:48px}.body h3{font-size:19px;margin-top:32px}.body figure{max-width:none;margin:34px 0}.body img{display:block;width:100%;height:auto;background:var(--face)}
+.body a{text-underline-offset:4px}.body li{margin-bottom:8px}.body pre{white-space:pre-wrap;background:var(--face);padding:16px;font:16px/1.7 inherit;font-family:inherit}.body blockquote{padding-left:18px;border-left:2px solid var(--line)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.6}th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}td:first-child,th:first-child{word-break:keep-all;overflow-wrap:normal;min-width:4.2em}.s5 .art img{object-position:50% 0}thead th{border-color:var(--fg)}
+.film{background:var(--face);margin-bottom:34px}.film video{display:block;margin:auto;max-width:100%;max-height:78vh}
+.next{display:grid;gap:4px;margin-top:64px;padding-top:18px;border-top:1px solid var(--fg)}.next span{color:var(--sub);font-size:15px}.next a{font-weight:700;font-size:20px;line-height:1.45;min-height:44px}
+@media(max-width:860px){.hero{gap:24px;padding-bottom:56px}.say,.lead{grid-column:1/-1}.say{padding:0}.say .go{margin:0;padding:0}.grid{gap:28px 14px}.s4,.s5,.s7{grid-column:span 6}.card .art,.s4 .art{height:46vw}.s7{grid-column:1/-1}.s7 .art{height:58vw}.s5{grid-column:1/-1}.s5 .art{height:70vw}.top{height:64px}.logo svg{height:32px}.top nav{gap:0}.top nav a{padding:0 9px}}
+@media(max-width:480px){.list a{grid-template-columns:minmax(0,1fr)}.card b{font-size:16px}th,td{padding-right:10px;font-size:15px}}
+</style></head><body>
+<header class="top"><a class="logo" href="index.html" aria-label="뉴노카연구소 처음 화면"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 251 216" fill="#0C0C0D"><path transform="translate(0 0)" d="M0 0H15V100H0ZM57 0H72V100H57ZM0 0L18.75 0L72 100L53.25 100Z"/><path transform="translate(81 0)" d="M0 0H15V100H0ZM0 0H61V15H0ZM0 85H61V100H0Z"/><path transform="translate(151 0)" d="M0 0L17.25 0L39.25 100L22 100ZM41.38 0L58.62 0L39.25 100L22 100ZM41.38 0L58.62 0L78 100L60.75 100ZM82.75 0L100 0L78 100L60.75 100Z"/><path transform="translate(0 116)" d="M0 0H15V100H0ZM41 0H56V100H41ZM0 0L18.75 0L56 100L37.25 100Z"/><path transform="translate(65 116)" d="M22 0H34A22 22 0 0 1 56 22V78A22 22 0 0 1 34 100H22A22 22 0 0 1 0 78V22A22 22 0 0 1 22 0ZM22 15A7 7 0 0 0 15 22V78A7 7 0 0 0 22 85H34A7 7 0 0 0 41 78V22A7 7 0 0 0 34 15Z"/><path transform="translate(130 116)" d="M56 0H22A22 22 0 0 0 0 22V78A22 22 0 0 0 22 100H56V85H22A7 7 0 0 1 15 78V22A7 7 0 0 1 22 15H56Z"/><path transform="translate(195 116)" d="M0 100V22A22 22 0 0 1 22 0H34A22 22 0 0 1 56 22V100H41V67H15V100ZM22 15A7 7 0 0 0 15 22V52H41V22A7 7 0 0 0 34 15Z"/><g fill="#0C0C0D"><path transform="translate(81 0)" d="M0 42.5H52.46V57.5H0Z"/></g></svg>
+</a><nav aria-label="주 메뉴"><a href="index.html#works">작업</a><a href="index.html#posts">글</a><a href="index.html#channels">채널</a></nav></header>
+<main><article><header><h1>AI의 글·영상 평가가 매번 다를 때, 두 번 물어 고칠 곳 찾는 법</h1><p class="k">12월 29일</p></header><div class="body"><p>AI의 평가가 매번 다르면 같은 자료로 두 번 묻습니다. 두 답에서 겹치는 지적만 골라 고칩니다.</p>
+<figure><img src="img/01c_1400.jpg" width="1200" height="750" alt="두 답에 모두 나온 지적만 파란색으로 표시했고, 한쪽에만 나온 지적은 회색으로 두었다." loading=lazy></figure>
+<p>예를 들어 가게 소개 글에 “예약은 여기서 받습니다”라는 문장이 있다고 해 봅시다. 바로 아래에는 ‘케이크 주문’과 ‘방문 예약’ 버튼이 있습니다. 손님은 생일 케이크를 직접 찾으러 갈 생각입니다. 어느 쪽을 눌러야 할까요?</p>
+<h2>AI에게 손님이 하려는 일을 알려 주기</h2>
+<p>“이 글 어때요?”라고 물으면 한쪽 답은 말투를, 다른 쪽 답은 예약 방법을 이야기할 수 있습니다. 둘 다 글에 관한 의견입니다. 하지만 손님이 케이크를 주문할 때 어디서 망설일지 알고 싶다면 질문을 조금 좁혀야 합니다.</p>
+<p>손님이 할 일을 한 줄로 씁니다. 위 가게라면 “처음 온 손님이 생일 케이크를 예약하고 매장에서 직접 받으려고 합니다”로 충분합니다. 어느 버튼을 눌러야 하는지는 일러 주지 않습니다.</p>
+<p>글은 제목부터 끝까지 붙여 넣습니다. 손님이 글 아래에서 버튼을 골라야 한다면 버튼에 적힌 말도 함께 넣습니다. 버튼을 빼면 글에 주문 방법이 빠진 건지, AI에게 보여 준 부분에만 없는 건지 구분하기 어렵습니다.</p>
+<h2>새 대화에 두 번 붙여 넣을 평가 요청문</h2>
+<p>대괄호 안을 채우고 요청문을 복사합니다. 예를 들어 길을 안내하는 여행 영상이라면 볼 사람은 ‘이 동네에 처음 온 여행객’입니다. 하려는 일은 ‘역에서 내려 시장 입구 찾기’로 적습니다.</p>
+<p>영상에서 뽑은 사진만 보내도 됩니다. 이때는 역 출구부터 시장 입구까지 길을 고르는 장면을 순서대로 담습니다. 두 번 다 같은 사진을 쓰도록 한곳에 모아 둡니다.</p>
+<pre><code class="language-text">이 자료를 처음 볼 사람은 [볼 사람]이야. 이 사람이 하려는 일은 [하려는 일]이야.
+글이라면 첫 문단과 안내 문구를, 영상이라면 화면 구성과 자막을 살펴봐 줘.
+각 항목을 좋음 / 보통 / 고칠 것 중 하나로 표시하고 이유를 한 문장씩 써 줘.
+‘고칠 것’에는 아래 내용을 덧붙여 줘.
+- 글이면 해당 문장을 그대로 인용하고, 영상이면 어느 장면의 어디인지 짚어 줘.
+- 그곳에서 보는 사람이 무엇을 결정하기 어려운지 적어 줘.
+- 원래 뜻을 살리면서 그 부분만 고칠 방법을 제안해 줘.
+자료만으로 알 수 없는 항목은 ‘확인 불가’로 표시해 줘.
+</code></pre>
+<p>새 대화에 요청문과 자료를 함께 넣고 첫 답을 따로 저장합니다. 같은 AI에서 새 대화를 또 엽니다. 첫 답은 빼고 같은 요청문과 자료만 넣습니다. 중간에 문장을 손보거나 영상에서 다른 장면을 골라 보내면 무엇 때문에 답이 달라졌는지 알기 어렵습니다.</p>
+<h2>두 답에서 같은 지적을 가려내는 법</h2>
+<p>두 답의 ‘고칠 것’을 나란히 놓습니다. 표현이 달라도 손님이 같은 자리에서 같은 선택을 두고 망설인다면 겹치는 지적입니다.</p>
+<p>예를 들어 한쪽은 ‘여기’가 모호하다고 합니다. 다른 쪽은 직접 찾으러 갈 때 ‘방문 예약’을 눌러야 하는지 헷갈린다고 합니다. 둘 다 버튼을 고르기 어렵다는 뜻입니다.</p>
+<p>이 가게에서 ‘케이크 주문’으로 예약을 받는다면 안내 문구에 버튼 이름을 넣습니다. 이렇게 써 봅니다. “생일 케이크를 매장에서 직접 받으실 분도 아래 ‘케이크 주문’을 눌러 주세요.”</p>
+<div class="scroll"><table>
+<thead>
+<tr>
+<th>두 답을 대조할 때</th>
+<th>할 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>같은 곳에서 같은 불편을 짚었나요?</td>
+<td>원문에서 확인한 뒤 그 부분만 고칩니다.</td>
+</tr>
+<tr>
+<td>같은 곳이지만 이유가 다른가요?</td>
+<td>두 의견을 따로 적고 일단 그대로 둡니다.</td>
+</tr>
+<tr>
+<td>한쪽에서만 지적했나요?</td>
+<td>고칠 목록에서 뺍니다.</td>
+</tr>
+<tr>
+<td>자료로 확인할 수 없나요?</td>
+<td>해당 부분을 직접 읽거나 재생합니다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>영상에서는 장면이 같아도 이유를 살핍니다. 예를 들어 시장 입구 장면에서 한쪽은 자막이 작다고 하고 다른 쪽은 자막이 간판을 가린다고 해 봅시다. ‘자막’이라는 말만 겹칩니다. 여기서 글자를 키우면 간판을 더 가릴 수도 있습니다.</p>
+<p>두 답이 일치해도 확인할 일이 남습니다. 정지 화면만 줬는데 두 답 모두 자막이 너무 빨리 사라진다고 한다면, 그 말만 듣고 자막 시간을 늘리기는 어렵습니다. 영상을 평소 속도로 틀고 길 안내 문구를 끝까지 읽기 전에 장면이 바뀌는지 살펴봅니다.</p></div><nav class="next" aria-label="이어 보기"><span>다음 글</span><a href="post-n20.html">포토샵에서 AI를 꺼도 일러스트레이터는 아직이에요</a></nav></article></main><footer id="channels"><h2>뉴노카연구소 채널</h2><p><a href="https://www.youtube.com/@newnocaai">유튜브</a><a href="https://blog.naver.com/s05698">네이버 블로그</a><a href="https://newnoca.tistory.com">티스토리</a></p></footer></body></html>
